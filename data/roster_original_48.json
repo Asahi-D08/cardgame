@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "saber",
+    "serial": 1,
+    "name": "阿尔托莉雅·潘德拉贡",
+    "enName": "Artoria Pendragon (Saber)",
+    "work": "Fate/stay night",
+    "year": 2004,
+    "faction": "typemoon",
+    "rarity": "UR",
+    "score": 185,
+    "scene": "fantasy_shrine",
+    "traits": [
+      {
+        "label": "骑士道",
+        "tier": 4
+      },
+      {
+        "label": "剑术",
+        "tier": 4
+      },
+      {
+        "label": "吃货",
+        "tier": 3
+      }
+    ],
+    "quote": "我问你，你就是我的 Master 吗？",
+    "bio": "不列颠王亚瑟的真身，以 Saber 职阶被召唤的誓约胜利之剑持有者，凛然的金发骑士王。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, golden blonde hair in a braided bun with a blue ribbon and one ahoge, emerald green eyes, royal blue knight dress with white trim, silver steel breastplate and silver gauntlets, holding a glowing golden sword"
+  },
+  {
+    "id": "kurisu",
+    "serial": 2,
+    "name": "牧濑红莉栖",
+    "enName": "Makise Kurisu",
+    "work": "命运石之门",
+    "year": 2009,
+    "faction": "classic_gal",
+    "rarity": "UR",
+    "score": 183,
+    "scene": "akiba_street",
+    "traits": [
+      {
+        "label": "天才",
+        "tier": 4
+      },
+      {
+        "label": "傲娇",
+        "tier": 4
+      },
+      {
+        "label": "吐槽",
+        "tier": 3
+      }
+    ],
+    "quote": "我说了多少遍了，不要叫我助手！",
+    "bio": "维克多·孔多利亚大学脑科学研究所的天才少女研究员，未来道具研究所的编号 004。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long straight chestnut auburn hair with parted bangs, violet eyes, open white lab coat over white collared shirt with loose red necktie, black shorts, black tights, brown boots"
+  },
+  {
+    "id": "miku",
+    "serial": 3,
+    "name": "初音未来",
+    "enName": "Hatsune Miku",
+    "work": "Vocaloid",
+    "year": 2007,
+    "faction": "anime",
+    "rarity": "UR",
+    "score": 181,
+    "scene": "neon_stage",
+    "traits": [
+      {
+        "label": "歌声",
+        "tier": 4
+      },
+      {
+        "label": "活力",
+        "tier": 4
+      },
+      {
+        "label": "知名度",
+        "tier": 4
+      }
+    ],
+    "quote": "大家好，我是初音未来，请多关照！",
+    "bio": "Crypton 发行的虚拟歌姬，标志性的青绿色双马尾点亮了全世界的演唱会舞台。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long cyan-teal hair in twintails with black-and-red square hair clips, teal eyes, black headset, silver-grey sleeveless collared shirt with teal necktie, black detached sleeves, black pleated skirt, black thigh-high boots, tiny red 01 mark on shoulder"
+  },
+  {
+    "id": "rei",
+    "serial": 4,
+    "name": "绫波丽",
+    "enName": "Ayanami Rei",
+    "work": "新世纪福音战士",
+    "year": 1995,
+    "faction": "anime",
+    "rarity": "UR",
+    "score": 178,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "冷静",
+        "tier": 4
+      },
+      {
+        "label": "神秘",
+        "tier": 4
+      },
+      {
+        "label": "治愈",
+        "tier": 3
+      }
+    ],
+    "quote": "对不起，这种时候我不知道该露出什么表情。",
+    "bio": "初号机之外的零号机专属驾驶员，淡蓝短发与红瞳构成了动漫史上最具代表性的无口少女。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short pale sky-blue bob haircut with straight bangs and white headset clips, crimson red eyes, white pilot plugsuit with black collar, blue chest accents, and orange shoulder tabs"
+  },
+  {
+    "id": "okabe",
+    "serial": 5,
+    "name": "冈部伦太郎",
+    "enName": "Okabe Rintarou",
+    "work": "命运石之门",
+    "year": 2009,
+    "faction": "classic_gal",
+    "rarity": "SSR",
+    "score": 159,
+    "scene": "akiba_street",
+    "traits": [
+      {
+        "label": "中二",
+        "tier": 4
+      },
+      {
+        "label": "责任感",
+        "tier": 4
+      },
+      {
+        "label": "时间旅行",
+        "tier": 4
+      }
+    ],
+    "quote": "我乃疯狂科学家凤凰院凶真！El Psy Kongroo.",
+    "bio": "未来道具研究所所长，自称“疯狂科学家”，为拯救同伴一次次穿越世界线。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, male, short slicked-back black hair, hazel brown eyes, open white lab coat over white t-shirt and khaki-beige trousers, brown shoes, red pen in chest pocket, holding a silver flip phone"
+  },
+  {
+    "id": "nagisa",
+    "serial": 6,
+    "name": "古河渚",
+    "enName": "Furukawa Nagisa",
+    "work": "CLANNAD",
+    "year": 2004,
+    "faction": "key",
+    "rarity": "SSR",
+    "score": 158,
+    "scene": "sakura_slope",
+    "traits": [
+      {
+        "label": "温柔",
+        "tier": 4
+      },
+      {
+        "label": "体弱",
+        "tier": 3
+      },
+      {
+        "label": "团子",
+        "tier": 4
+      }
+    ],
+    "quote": "我，最喜欢这所学校了。可是……一切都会改变的。",
+    "bio": "光坂高中的留级生，一头双呆毛与团子大家族的忠实粉丝，Key 社催泪神作的核心女主角。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, shoulder-length wavy brown hair with two M-shaped ahoge and small red hair clips, warm amber brown eyes, cream-yellow school blazer with dark navy trim and red chest ribbon, dark navy pleated skirt, black stockings, holding a pink dango plush"
+  },
+  {
+    "id": "kazusa",
+    "serial": 7,
+    "name": "冬马和纱",
+    "enName": "Touma Kazusa",
+    "work": "白色相簿2",
+    "year": 2010,
+    "faction": "classic_gal",
+    "rarity": "SSR",
+    "score": 157,
+    "scene": "snow_street",
+    "traits": [
+      {
+        "label": "音乐",
+        "tier": 4
+      },
+      {
+        "label": "孤高",
+        "tier": 3
+      },
+      {
+        "label": "深情",
+        "tier": 4
+      }
+    ],
+    "quote": "为什么你会这么熟练啊！你和雪菜亲过多少次了啊！？",
+    "bio": "钢琴天才与问题少女，在冬日的轻音部里留下了最令人心碎的一份恋情。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long straight jet-black hair with blunt bangs and side locks, deep blue eyes, black school blazer over white collared shirt with blue ribbon tie, blue pleated skirt with white stripes, black tights, brown loafers"
+  },
+  {
+    "id": "rin_tohsaka",
+    "serial": 8,
+    "name": "远坂凛",
+    "enName": "Tohsaka Rin",
+    "work": "Fate/stay night",
+    "year": 2004,
+    "faction": "typemoon",
+    "rarity": "SSR",
+    "score": 156,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "魔术",
+        "tier": 4
+      },
+      {
+        "label": "傲娇",
+        "tier": 4
+      },
+      {
+        "label": "优等生",
+        "tier": 3
+      }
+    ],
+    "quote": "我可是远坂凛，给我记住了！",
+    "bio": "冬木市的管理者远坂家当主，优等生面具下是爱逞强又容易失误的魔术师少女。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long wavy black hair in two side-up twintails tied with black ribbons, aqua blue eyes, red turtleneck sweater with white cross emblem on chest, black pleated skirt, black thigh-high socks, brown loafers"
+  },
+  {
+    "id": "frieren",
+    "serial": 9,
+    "name": "芙莉莲",
+    "enName": "Frieren",
+    "work": "葬送的芙莉莲",
+    "year": 2023,
+    "faction": "anime",
+    "rarity": "SSR",
+    "score": 155,
+    "scene": "mystic_forest",
+    "traits": [
+      {
+        "label": "魔法",
+        "tier": 4
+      },
+      {
+        "label": "长寿",
+        "tier": 4
+      },
+      {
+        "label": "懒散",
+        "tier": 3
+      }
+    ],
+    "quote": "人类的寿命……真的很短呢。",
+    "bio": "与勇者一行击败魔王的精灵魔法使，在勇者逝去之后才开始学习“了解人类”。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long silver-white hair in two high twintails with parted bangs, emerald green eyes, pointed elf ears with red-and-gold drop earrings, white gold-trimmed mage capelet and white skirt over black-and-white striped shirt, brown boots, holding a red staff with gold crescent"
+  },
+  {
+    "id": "madoka",
+    "serial": 10,
+    "name": "鹿目圆",
+    "enName": "Kaname Madoka",
+    "work": "魔法少女小圆",
+    "year": 2011,
+    "faction": "anime",
+    "rarity": "SSR",
+    "score": 154,
+    "scene": "sakura_slope",
+    "traits": [
+      {
+        "label": "温柔",
+        "tier": 4
+      },
+      {
+        "label": "勇气",
+        "tier": 4
+      },
+      {
+        "label": "牺牲",
+        "tier": 4
+      }
+    ],
+    "quote": "我想让所有的魔女，在诞生之前就将其消灭！",
+    "bio": "见泷原中学二年级的粉发少女，最终许下改写宇宙法则的愿望，化身“圆环之理”。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short pink hair tied in small twin pigtails with red ribbons, pink eyes, pink and white frilly magical girl dress with puffy sleeves, red bow and glowing pink soul gem on chest, white thigh-high stockings, pink shoes"
+  },
+  {
+    "id": "mikoto",
+    "serial": 11,
+    "name": "御坂美琴",
+    "enName": "Misaka Mikoto",
+    "work": "某科学的超电磁炮",
+    "year": 2008,
+    "faction": "anime",
+    "rarity": "SSR",
+    "score": 152,
+    "scene": "akiba_street",
+    "traits": [
+      {
+        "label": "电击",
+        "tier": 4
+      },
+      {
+        "label": "正义感",
+        "tier": 4
+      },
+      {
+        "label": "傲娇",
+        "tier": 3
+      }
+    ],
+    "quote": "我可是学园都市第三位的 Level 5，御坂美琴！",
+    "bio": "常盘台中学的王牌电击使，号称“超电磁炮”的学园都市第三位。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short chestnut brown hair with side bangs and white flower hairclip on right side, chestnut brown eyes, tan-beige sweater vest over white short-sleeve blouse, grey pleated skirt, white loose socks, brown loafers, blue-yellow electric sparks on hand"
+  },
+  {
+    "id": "rem",
+    "serial": 12,
+    "name": "雷姆",
+    "enName": "Rem",
+    "work": "Re:从零开始的异世界生活",
+    "year": 2016,
+    "faction": "anime",
+    "rarity": "SSR",
+    "score": 150,
+    "scene": "fantasy_shrine",
+    "traits": [
+      {
+        "label": "忠诚",
+        "tier": 4
+      },
+      {
+        "label": "怪力",
+        "tier": 4
+      },
+      {
+        "label": "家务",
+        "tier": 3
+      }
+    ],
+    "quote": "昴君，是雷姆的英雄。",
+    "bio": "罗兹瓦尔宅邸的鬼族女仆，蓝发少女将全部的爱与忠诚都献给了菜月昴。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short sky-blue bob haircut with bangs covering right eye, light blue eyes, white frilly maid headband with pink flower ribbon and pink hair clips on left side, black maid dress with white frilly apron and white detached sleeves, white stockings"
+  },
+  {
+    "id": "setsuna",
+    "serial": 13,
+    "name": "小木曾雪菜",
+    "enName": "Ogiso Setsuna",
+    "work": "白色相簿2",
+    "year": 2010,
+    "faction": "classic_gal",
+    "rarity": "SR",
+    "score": 139,
+    "scene": "snow_street",
+    "traits": [
+      {
+        "label": "温柔",
+        "tier": 4
+      },
+      {
+        "label": "歌姬",
+        "tier": 3
+      },
+      {
+        "label": "坚强",
+        "tier": 3
+      }
+    ],
+    "quote": "为什么会变成这样呢……明明本该是如梦般幸福的时光。",
+    "bio": "峰城大附属的“校园小姐”，蝶结双马尾下的温柔笑容是白色相簿2中最耀眼的存在。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long light golden-brown hair in low twintails tied with black ribbons and blunt bangs, warm amber eyes, charcoal-black school blazer over white shirt with blue bow tie, blue plaid pleated skirt, black knee socks, holding a silver microphone"
+  },
+  {
+    "id": "shiki",
+    "serial": 14,
+    "name": "两仪式",
+    "enName": "Ryougi Shiki",
+    "work": "空之境界",
+    "year": 2007,
+    "faction": "typemoon",
+    "rarity": "SR",
+    "score": 138,
+    "scene": "traditional_shrine",
+    "traits": [
+      {
+        "label": "直死之魔眼",
+        "tier": 4
+      },
+      {
+        "label": "冷艳",
+        "tier": 4
+      },
+      {
+        "label": "和风",
+        "tier": 3
+      }
+    ],
+    "quote": "只要是活着的东西，神明也杀给你看。",
+    "bio": "身怀“直死之魔眼”的少女，红色皮夹克下的和服是她最具辨识度的装束。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short ink-black hair with parted bangs and small ahoge, dark obsidian-black eyes, pale blue kimono with red obi sash under a cropped red leather jacket, brown leather lace-up boots, holding a silver dagger"
+  },
+  {
+    "id": "arcueid",
+    "serial": 15,
+    "name": "爱尔奎特",
+    "enName": "Arcueid Brunestud",
+    "work": "月姬",
+    "year": 2000,
+    "faction": "typemoon",
+    "rarity": "SR",
+    "score": 137,
+    "scene": "snow_street",
+    "traits": [
+      {
+        "label": "真祖",
+        "tier": 4
+      },
+      {
+        "label": "天然",
+        "tier": 4
+      },
+      {
+        "label": "战斗力",
+        "tier": 4
+      }
+    ],
+    "quote": "志贵，我们去约会吧！",
+    "bio": "白色公主、真祖之姬，对现代社会充满好奇，与远野志贵展开一段不可思议的月夜之旅。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short neck-length golden blonde hair with curved bangs, glowing crimson red eyes, white long-sleeved turtleneck sweater, long deep violet-purple skirt, black ankle boots"
+  },
+  {
+    "id": "sakura_matou",
+    "serial": 16,
+    "name": "间桐樱",
+    "enName": "Matou Sakura",
+    "work": "Fate/stay night",
+    "year": 2004,
+    "faction": "typemoon",
+    "rarity": "SR",
+    "score": 136,
+    "scene": "sakura_slope",
+    "traits": [
+      {
+        "label": "贤惠",
+        "tier": 4
+      },
+      {
+        "label": "隐忍",
+        "tier": 4
+      },
+      {
+        "label": "后辈",
+        "tier": 3
+      }
+    ],
+    "quote": "前辈，如果我变成了坏人，你会原谅我吗？",
+    "bio": "每天清晨为卫宫士郎做早饭的后辈，紫发温柔少女背后隐藏着沉重的秘密。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long straight violet-purple hair with a pink-red ribbon bow on the left side, violet eyes, soft pink cardigan sweater over white collared blouse with red ribbon, long cream-white skirt, brown shoes"
+  },
+  {
+    "id": "asuka",
+    "serial": 17,
+    "name": "惣流·明日香",
+    "enName": "Souryuu Asuka Langley",
+    "work": "新世纪福音战士",
+    "year": 1995,
+    "faction": "anime",
+    "rarity": "SR",
+    "score": 136,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "好胜",
+        "tier": 4
+      },
+      {
+        "label": "天才",
+        "tier": 4
+      },
+      {
+        "label": "傲娇",
+        "tier": 4
+      }
+    ],
+    "quote": "你是笨蛋吗！",
+    "bio": "贰号机驾驶员，德美混血的天才少女，骄傲的红发和红色插入栓是她的标志。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long wavy orange-red hair in twin tails held by red headset hairclips, sapphire blue eyes, crimson-red pilot plugsuit with orange chest panels, green collar accent, and white 02 mark"
+  },
+  {
+    "id": "misuzu",
+    "serial": 18,
+    "name": "神尾观铃",
+    "enName": "Kamio Misuzu",
+    "work": "AIR",
+    "year": 2000,
+    "faction": "key",
+    "rarity": "SR",
+    "score": 135,
+    "scene": "summer_beach",
+    "traits": [
+      {
+        "label": "天然",
+        "tier": 4
+      },
+      {
+        "label": "笑容",
+        "tier": 4
+      },
+      {
+        "label": "纯真",
+        "tier": 3
+      }
+    ],
+    "quote": "嘎哦——观铃酱，加油！",
+    "bio": "海边小镇上的少女，金色长马尾和招牌的“嘎哦”是 AIR 夏日故事的象征。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long golden blonde hair in a low ponytail tied with a big white ribbon and side locks, deep ocean-blue eyes, black sleeveless jumper dress over cream-yellow puff-sleeve sailor blouse with red ascot tie, white socks, black shoes"
+  },
+  {
+    "id": "bocchi",
+    "serial": 19,
+    "name": "后藤一里",
+    "enName": "Gotoh Hitori (Bocchi)",
+    "work": "孤独摇滚！",
+    "year": 2022,
+    "faction": "anime",
+    "rarity": "SR",
+    "score": 135,
+    "scene": "neon_stage",
+    "traits": [
+      {
+        "label": "社恐",
+        "tier": 4
+      },
+      {
+        "label": "吉他",
+        "tier": 4
+      },
+      {
+        "label": "反差",
+        "tier": 3
+      }
+    ],
+    "quote": "要、要被阳光融化了……！",
+    "bio": "结束乐队的吉他手，极度社恐的粉发少女，一旦弹起吉他便会爆发惊人的才华。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long straight bubblegum-pink hair with side ahoge and blue-and-yellow cube hair clips on right side, aqua blue eyes, zipped pink tracksuit jacket with white stripes, dark grey pleated skirt, black knee socks, holding a black-and-gold electric guitar"
+  },
+  {
+    "id": "kanade",
+    "serial": 20,
+    "name": "立华奏",
+    "enName": "Tachibana Kanade",
+    "work": "Angel Beats!",
+    "year": 2010,
+    "faction": "key",
+    "rarity": "SR",
+    "score": 134,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "无口",
+        "tier": 4
+      },
+      {
+        "label": "战斗力",
+        "tier": 4
+      },
+      {
+        "label": "麻婆豆腐",
+        "tier": 3
+      }
+    ],
+    "quote": "我不是天使，我是学生会长立华奏。",
+    "bio": "死后世界学校的学生会长，被死后战线称作“天使”，其实是爱吃麻婆豆腐的善良少女。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long straight silver-white hair with straight bangs and a pale blue barrette, golden amber eyes, white school blazer with dark navy trim and red-and-navy ribbon tie, dark navy pleated skirt, white knee socks, brown loafers, delicate glowing white angel wings"
+  },
+  {
+    "id": "yuki",
+    "serial": 21,
+    "name": "水上由岐",
+    "enName": "Minakami Yuki",
+    "work": "美好的每一天",
+    "year": 2010,
+    "faction": "classic_gal",
+    "rarity": "SR",
+    "score": 133,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "烟枪",
+        "tier": 3
+      },
+      {
+        "label": "文学",
+        "tier": 3
+      },
+      {
+        "label": "武艺",
+        "tier": 3
+      }
+    ],
+    "quote": "果然，好女人要有的是烟、楼顶……还有轻飘飘的衣服呀。",
+    "bio": "《兔子洞》篇章的主角，惯于逃课读书的哥特少女，总是在天台上吹着风。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long dark brown hair in a high ponytail tied with two black feather ornaments, warm brown eyes, black frilly gothic lolita dress with white lace trim, black ribbon choker, black thigh-high socks, black shoes"
+  },
+  {
+    "id": "rika",
+    "serial": 22,
+    "name": "古手梨花",
+    "enName": "Furude Rika",
+    "work": "寒蝉鸣泣之时",
+    "year": 2002,
+    "faction": "classic_gal",
+    "rarity": "SR",
+    "score": 132,
+    "scene": "traditional_shrine",
+    "traits": [
+      {
+        "label": "巫女",
+        "tier": 4
+      },
+      {
+        "label": "轮回",
+        "tier": 4
+      },
+      {
+        "label": "尼噗",
+        "tier": 3
+      }
+    ],
+    "quote": "咪啪～☆ 我会好好加油的说！",
+    "bio": "古手神社的巫女，表面是可爱的小女孩，实则经历了无数次轮回的百年魔女。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long indigo-purple hair with straight hime bangs and yellow flower hair ornament, violet eyes, white miko kosode top with crimson-red hakama skirt, white socks, holding a golden ceremonial bell wand"
+  },
+  {
+    "id": "chitanda",
+    "serial": 23,
+    "name": "千反田爱瑠",
+    "enName": "Chitanda Eru",
+    "work": "冰菓",
+    "year": 2012,
+    "faction": "anime",
+    "rarity": "SR",
+    "score": 132,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "好奇心",
+        "tier": 4
+      },
+      {
+        "label": "大小姐",
+        "tier": 3
+      },
+      {
+        "label": "纯真",
+        "tier": 3
+      }
+    ],
+    "quote": "折木同学，我很好奇！",
+    "bio": "神山高中古典部成员，豪农千反田家的千金，一旦好奇心被点燃就会无比认真。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long straight jet-black hair with blunt bangs across forehead, large sparkling violet-purple eyes, white sailor school blouse with dark navy collar trim and dark blue-gray neckerchief, dark navy pleated skirt, black knee socks, brown loafers"
+  },
+  {
+    "id": "saya",
+    "serial": 24,
+    "name": "沙耶",
+    "enName": "Saya",
+    "work": "沙耶之歌",
+    "year": 2003,
+    "faction": "classic_gal",
+    "rarity": "SR",
+    "score": 131,
+    "scene": "mystic_forest",
+    "traits": [
+      {
+        "label": "孤独",
+        "tier": 4
+      },
+      {
+        "label": "异形",
+        "tier": 4
+      },
+      {
+        "label": "纯爱",
+        "tier": 3
+      }
+    ],
+    "quote": "我只有你了，所以，请不要离开我。",
+    "bio": "在郁之的世界里化作白裙少女的异界存在，虚渊玄笔下最扭曲也最纯粹的爱情。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long dark mint-teal green hair with two ear-like side locks, bright emerald green eyes, sleeveless short white sundress with blue-violet chest ribbon, white sandals"
+  },
+  {
+    "id": "kirigiri",
+    "serial": 25,
+    "name": "雾切响子",
+    "enName": "Kirigiri Kyouko",
+    "work": "弹丸论破",
+    "year": 2010,
+    "faction": "classic_gal",
+    "rarity": "R",
+    "score": 119,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "推理",
+        "tier": 4
+      },
+      {
+        "label": "冷静",
+        "tier": 3
+      },
+      {
+        "label": "神秘",
+        "tier": 3
+      }
+    ],
+    "quote": "我不会放弃真相。",
+    "bio": "希望峰学园的“超高校级侦探”，薰衣草色长发与黑手套是她的标志。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long pale lavender-silver hair with single left side braid tied with black ribbon, violet purple eyes, dark plum-purple blazer over white blouse and brown tie, black pleated miniskirt, black silver-studded gloves, black thigh-high boots, holding a silver magnifying glass"
+  },
+  {
+    "id": "tomoyo",
+    "serial": 26,
+    "name": "坂上智代",
+    "enName": "Sakagami Tomoyo",
+    "work": "CLANNAD",
+    "year": 2004,
+    "faction": "key",
+    "rarity": "R",
+    "score": 118,
+    "scene": "sakura_slope",
+    "traits": [
+      {
+        "label": "格斗",
+        "tier": 4
+      },
+      {
+        "label": "学生会",
+        "tier": 3
+      },
+      {
+        "label": "毛绒玩具",
+        "tier": 3
+      }
+    ],
+    "quote": "为了守护这条坡道上的樱花树，我绝不会放弃！",
+    "bio": "转学而来的最强学生，银发黑发带，以一己之力对抗不良少年的“学园守护者”。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long straight silver-grey hair with a black headband and bangs, navy blue eyes, cream-yellow school blazer with dark navy trim, red chest ribbon, and red armband, dark navy pleated skirt, black tights, brown shoes"
+  },
+  {
+    "id": "mai",
+    "serial": 27,
+    "name": "樱岛麻衣",
+    "enName": "Sakurajima Mai",
+    "work": "青春猪头少年",
+    "year": 2018,
+    "faction": "anime",
+    "rarity": "R",
+    "score": 118,
+    "scene": "summer_beach",
+    "traits": [
+      {
+        "label": "兔女郎",
+        "tier": 4
+      },
+      {
+        "label": "成熟",
+        "tier": 3
+      },
+      {
+        "label": "毒舌",
+        "tier": 3
+      }
+    ],
+    "quote": "我说啊，咲太，我可能比你想象的还要喜欢你哦。",
+    "bio": "峰原高中的三年级学姐与人气女演员，穿着兔女郎装束的她拥有最令人难忘的登场。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, waist-length straight black hair with left-swept bangs, pink bunny hairclip, and tall black bunny ears headband, blue-violet eyes, glossy black bunny leotard with white collar and black bow tie, white wrist cuffs, sheer black tights, black heels"
+  },
+  {
+    "id": "aoko",
+    "serial": 28,
+    "name": "苍崎青子",
+    "enName": "Aozaki Aoko",
+    "work": "魔法使之夜",
+    "year": 2012,
+    "faction": "typemoon",
+    "rarity": "R",
+    "score": 117,
+    "scene": "mystic_forest",
+    "traits": [
+      {
+        "label": "魔法使",
+        "tier": 4
+      },
+      {
+        "label": "暴力",
+        "tier": 3
+      },
+      {
+        "label": "直率",
+        "tier": 3
+      }
+    ],
+    "quote": "我可是，最新的魔法使哦！",
+    "bio": "魔法使之夜的主人公，见崎高中二年级生，一头栗色长发的“魔法使”少女。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long straight chestnut brown hair with blunt bangs, sapphire blue eyes, no glasses, light blue sweatshirt over white collar shirt, dark grey jeans, blue-and-white sneakers, glowing cyan-blue magic spark in hand"
+  },
+  {
+    "id": "yukino",
+    "serial": 29,
+    "name": "雪之下雪乃",
+    "enName": "Yukinoshita Yukino",
+    "work": "我的青春恋爱物语果然有问题",
+    "year": 2013,
+    "faction": "anime",
+    "rarity": "R",
+    "score": 117,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "毒舌",
+        "tier": 3
+      },
+      {
+        "label": "完美",
+        "tier": 4
+      },
+      {
+        "label": "孤高",
+        "tier": 3
+      }
+    ],
+    "quote": "并不是授人以鱼，而是授人以渔。",
+    "bio": "总武高中奉侍部部长，黑长直与红色缎带的优等生，冷淡的外表下藏着笨拙的温柔。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long straight jet-black hair with flat ahoge and two red shoulder ribbons, cool sapphire blue eyes, black school blazer over white shirt with red ribbon tie, blue-and-black plaid pleated skirt, black thigh-high stockings, holding a blue book"
+  },
+  {
+    "id": "shiroha",
+    "serial": 30,
+    "name": "鸣濑白羽",
+    "enName": "Naruse Shiroha",
+    "work": "Summer Pockets",
+    "year": 2018,
+    "faction": "key",
+    "rarity": "R",
+    "score": 116,
+    "scene": "summer_beach",
+    "traits": [
+      {
+        "label": "神秘",
+        "tier": 3
+      },
+      {
+        "label": "白发",
+        "tier": 3
+      },
+      {
+        "label": "夏日",
+        "tier": 4
+      }
+    ],
+    "quote": "请不要和我扯上关系比较好哦。",
+    "bio": "鹿岛岛上的白发少女，蓝瞳中映着忘却了暑假的夏日记忆。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long straight pure-white hair with side locks and a white ribbon hair ornament with pink accent, clear blue eyes, white sailor blouse with black collar trim and black ascot tie, white pleated skirt, black tights, brown loafers, holding a red watermelon popsicle"
+  },
+  {
+    "id": "illya",
+    "serial": 31,
+    "name": "伊莉雅丝菲尔",
+    "enName": "Illyasviel von Einzbern",
+    "work": "Fate/stay night",
+    "year": 2004,
+    "faction": "typemoon",
+    "rarity": "R",
+    "score": 115,
+    "scene": "snow_street",
+    "traits": [
+      {
+        "label": "天真",
+        "tier": 4
+      },
+      {
+        "label": "魔术",
+        "tier": 3
+      },
+      {
+        "label": "腹黑",
+        "tier": 3
+      }
+    ],
+    "quote": "去吧，Berserker！",
+    "bio": "爱因兹贝伦的圣杯容器，银发红瞳的少女，天真笑容里藏着冷酷的一面。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long straight silver-white hair with blunt bangs, crimson red eyes, purple beret hat, violet-purple winter coat with white trim, pale lavender scarf, long white skirt, purple boots"
+  },
+  {
+    "id": "rena",
+    "serial": 32,
+    "name": "龙宫礼奈",
+    "enName": "Ryuuguu Rena",
+    "work": "寒蝉鸣泣之时",
+    "year": 2002,
+    "faction": "classic_gal",
+    "rarity": "R",
+    "score": 114,
+    "scene": "mystic_forest",
+    "traits": [
+      {
+        "label": "可爱",
+        "tier": 4
+      },
+      {
+        "label": "鉈",
+        "tier": 3
+      },
+      {
+        "label": "收集癖",
+        "tier": 3
+      }
+    ],
+    "quote": "哈呜～好可爱～想带回家～！",
+    "bio": "雏见泽村的少女，一看到可爱的东西就会进入“带回家”模式，鉈是她的象征。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short orange-auburn angled bob hair with longer side locks, bright sky-blue eyes, white beret hat, white puff-sleeve dress with lilac-purple chest bow and yellow trim, black thigh-high socks, brown boots, holding a silver cleaver hatchet"
+  },
+  {
+    "id": "kyou",
+    "serial": 33,
+    "name": "藤林杏",
+    "enName": "Fujibayashi Kyou",
+    "work": "CLANNAD",
+    "year": 2004,
+    "faction": "key",
+    "rarity": "R",
+    "score": 113,
+    "scene": "sakura_slope",
+    "traits": [
+      {
+        "label": "傲娇",
+        "tier": 3
+      },
+      {
+        "label": "班长",
+        "tier": 3
+      },
+      {
+        "label": "护妹",
+        "tier": 3
+      }
+    ],
+    "quote": "你这个笨蛋，真是的！",
+    "bio": "藤林椋的姐姐，紫色长直发的暴力班长，总是把妹妹的幸福放在最前面。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long straight violet-purple hair with a white ribbon bow on the left side, sharp purple tsurime eyes, cream-yellow school blazer with dark navy trim and red chest ribbon, dark navy pleated skirt, white knee socks, holding a thick red dictionary book"
+  },
+  {
+    "id": "rin_natsume",
+    "serial": 34,
+    "name": "枣铃",
+    "enName": "Natsume Rin",
+    "work": "Little Busters!",
+    "year": 2007,
+    "faction": "key",
+    "rarity": "R",
+    "score": 112,
+    "scene": "sakura_slope",
+    "traits": [
+      {
+        "label": "猫系",
+        "tier": 3
+      },
+      {
+        "label": "怕生",
+        "tier": 3
+      },
+      {
+        "label": "运动",
+        "tier": 3
+      }
+    ],
+    "quote": "走吧，Little Busters！",
+    "bio": "枣恭介的妹妹，喜欢和猫相处的高冷少女，头发里藏着一枚小铃铛。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long dark brown hair in high ponytail with one ahoge and yellow cat bell on white ribbon, ruby red eyes, black school blazer with red trim over white shirt with pink bow tie, grey-and-red plaid skirt, black knee socks"
+  },
+  {
+    "id": "mayuri",
+    "serial": 35,
+    "name": "椎名真由理",
+    "enName": "Shiina Mayuri",
+    "work": "命运石之门",
+    "year": 2009,
+    "faction": "classic_gal",
+    "rarity": "R",
+    "score": 111,
+    "scene": "akiba_street",
+    "traits": [
+      {
+        "label": "天然",
+        "tier": 4
+      },
+      {
+        "label": "治愈",
+        "tier": 4
+      },
+      {
+        "label": "COS",
+        "tier": 3
+      }
+    ],
+    "quote": "嘟嘟噜～！",
+    "bio": "冈部伦太郎的青梅竹马，自称“真由氏”，总是轻飘飘地治愈着大家。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short black bob hair with swept bangs, sky-blue eyes, pale sky-blue sun hat with dark blue ribbon, light blue puff-sleeve one-piece dress with dark blue chest ribbon, black leggings, white sandals, holding a small green metal Upa toy"
+  },
+  {
+    "id": "murasame",
+    "serial": 36,
+    "name": "丛雨",
+    "enName": "Murasame",
+    "work": "千恋*万花",
+    "year": 2016,
+    "faction": "yuzusoft",
+    "rarity": "R",
+    "score": 108,
+    "scene": "traditional_shrine",
+    "traits": [
+      {
+        "label": "古风",
+        "tier": 4
+      },
+      {
+        "label": "元气",
+        "tier": 4
+      },
+      {
+        "label": "怕鬼",
+        "tier": 3
+      }
+    ],
+    "quote": "吾辈可是在这里守护了五百年的神刀哦！",
+    "bio": "栖居在神刀丛雨丸中的幽灵少女，自称“吾辈”，外表稚嫩却拥有五百年的灵魂。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long emerald green hair in twin tails tied with red braided cords and blunt hime bangs, garnet red eyes, black-and-white sleeveless kimono minidress with red obi sash, black detached kimono sleeves, white socks, holding a red-scabbard katana"
+  },
+  {
+    "id": "ayu",
+    "serial": 37,
+    "name": "月宫亚由",
+    "enName": "Tsukimiya Ayu",
+    "work": "Kanon",
+    "year": 1999,
+    "faction": "key",
+    "rarity": "N",
+    "score": 96,
+    "scene": "snow_street",
+    "traits": [
+      {
+        "label": "鲷鱼烧",
+        "tier": 4
+      },
+      {
+        "label": "元气",
+        "tier": 3
+      },
+      {
+        "label": "守护",
+        "tier": 3
+      }
+    ],
+    "quote": "呜咕～！最喜欢吃鲷鱼烧了！",
+    "bio": "冬日街头的神秘少女，总是背着带翅膀的小背包，爱吃鲷鱼烧，口头禅是“uguu”。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, short warm brown hair with a red headband, crimson red eyes, tan-beige duffel coat with white toggles over red plaid skirt, brown backpack with two small white angel wings, cream-white mittens, brown snow boots, holding a golden-brown taiyaki pastry"
+  },
+  {
+    "id": "yuri",
+    "serial": 38,
+    "name": "仲村由理",
+    "enName": "Nakamura Yuri",
+    "work": "Angel Beats!",
+    "year": 2010,
+    "faction": "key",
+    "rarity": "N",
+    "score": 95,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "领袖",
+        "tier": 4
+      },
+      {
+        "label": "执着",
+        "tier": 3
+      },
+      {
+        "label": "枪械",
+        "tier": 3
+      }
+    ],
+    "quote": "我们要，向神明宣战！",
+    "bio": "死后战线（SSS）的创建者与领袖，为了对抗命运而聚集了一群同伴。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, shoulder-length magenta-purple hair with bangs and black headband with mint-green side ribbon, sea-green eyes, sky-blue sailor blouse with white collar stripes and crimson chest ribbon, red sleeve armband, beige pleated skirt, black thigh-high socks, holding a silver pistol"
+  },
+  {
+    "id": "suzuha",
+    "serial": 39,
+    "name": "阿万音铃羽",
+    "enName": "Amane Suzuha",
+    "work": "命运石之门",
+    "year": 2009,
+    "faction": "classic_gal",
+    "rarity": "N",
+    "score": 94,
+    "scene": "akiba_street",
+    "traits": [
+      {
+        "label": "打工战士",
+        "tier": 4
+      },
+      {
+        "label": "运动",
+        "tier": 3
+      },
+      {
+        "label": "使命",
+        "tier": 3
+      }
+    ],
+    "quote": "我是打工战士！",
+    "bio": "在秋叶原大楼打工的元气少女，实为来自未来的时间旅行者。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, shoulder-length brown hair in twin braids tied with black hair ties, golden amber eyes, dark teal-blue vintage tracksuit jacket with orange trim over grey tank top, black bike shorts, white socks, black-and-white sneakers"
+  },
+  {
+    "id": "mashiro",
+    "serial": 40,
+    "name": "椎名真白",
+    "enName": "Shiina Mashiro",
+    "work": "樱花庄的宠物女孩",
+    "year": 2012,
+    "faction": "anime",
+    "rarity": "N",
+    "score": 93,
+    "scene": "cozy_room",
+    "traits": [
+      {
+        "label": "天才画师",
+        "tier": 4
+      },
+      {
+        "label": "不会生活",
+        "tier": 3
+      },
+      {
+        "label": "无表情",
+        "tier": 3
+      }
+    ],
+    "quote": "空太，你想变成什么颜色？",
+    "bio": "樱花庄 202 室的天才画家，生活白痴，由神田空太悉心照料的“宠物女孩”。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long straight pale blonde hair to waist, warm amber-red eyes, sky-blue sweater vest over white collared shirt with red necktie, magenta-pink pleated skirt, white knee socks, brown loafers, holding a white sketchbook"
+  },
+  {
+    "id": "kotori",
+    "serial": 41,
+    "name": "五河琴里",
+    "enName": "Itsuka Kotori",
+    "work": "约会大作战",
+    "year": 2013,
+    "faction": "anime",
+    "rarity": "N",
+    "score": 91,
+    "scene": "neon_stage",
+    "traits": [
+      {
+        "label": "司令官",
+        "tier": 4
+      },
+      {
+        "label": "妹妹",
+        "tier": 3
+      },
+      {
+        "label": "棒棒糖",
+        "tier": 3
+      }
+    ],
+    "quote": "那么，开始我们的战争（约会）吧！",
+    "bio": "五河士道的义妹，戴上黑色缎带后变身拉塔托斯克的司令官，口中永远叼着棒棒糖。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long coral-red hair in twin tails tied with black ribbons and one small ahoge, crimson red eyes, crimson-red commander coat with gold trim draped over shoulders, white collared shirt with black tie, red pleated skirt, black thigh-high boots, white lollipop stick in mouth"
+  },
+  {
+    "id": "youhei",
+    "serial": 42,
+    "name": "春原阳平",
+    "enName": "Sunohara Youhei",
+    "work": "CLANNAD",
+    "year": 2004,
+    "faction": "key",
+    "rarity": "N",
+    "score": 88,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "搞笑",
+        "tier": 4
+      },
+      {
+        "label": "不良",
+        "tier": 2
+      },
+      {
+        "label": "挨揍",
+        "tier": 3
+      }
+    ],
+    "quote": "这、这不是我的错啊，冈崎！",
+    "bio": "冈崎朋也的损友，染成金发的足球特长生，是班级里永恒的吐槽担当。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, male, short messy bleached yellow-blond hair, blue eyes, goofy grin, cream-yellow school blazer with dark navy trim over white shirt and red necktie, dark navy trousers, brown shoes, white-and-black soccer ball prop"
+  },
+  {
+    "id": "faris",
+    "serial": 43,
+    "name": "菲利斯·喵喵",
+    "enName": "Faris NyanNyan",
+    "work": "命运石之门",
+    "year": 2009,
+    "faction": "classic_gal",
+    "rarity": "N",
+    "score": 87,
+    "scene": "akiba_street",
+    "traits": [
+      {
+        "label": "女仆",
+        "tier": 3
+      },
+      {
+        "label": "猫语",
+        "tier": 4
+      },
+      {
+        "label": "财阀",
+        "tier": 3
+      }
+    ],
+    "quote": "喵喵～菲利斯的魔法，发动喵！",
+    "bio": "秋叶原女仆咖啡厅 MayQueen+Nyan² 的店长，真名秋叶留未穗，说话总带着“喵”。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long pink hair in twin drill pigtails, bright pink eyes, white frilly maid headdress with pink-and-black cat ears and red ribbons, black lace maid dress with white frilly apron and red neck ribbon, black leggings"
+  },
+  {
+    "id": "nene",
+    "serial": 44,
+    "name": "绫地宁宁",
+    "enName": "Ayachi Nene",
+    "work": "魔女的夜宴",
+    "year": 2015,
+    "faction": "yuzusoft",
+    "rarity": "N",
+    "score": 86,
+    "scene": "cozy_room",
+    "traits": [
+      {
+        "label": "优等生",
+        "tier": 4
+      },
+      {
+        "label": "害羞",
+        "tier": 4
+      },
+      {
+        "label": "魔女",
+        "tier": 3
+      }
+    ],
+    "quote": "诶……诶诶？！我、我才没有在想那种事情呢！",
+    "bio": "姬松学园备受欢迎的优等生，实为收集“心之碎片”的魔女，白发呆毛是最大特征。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long silver-white hair in low twin tails tied with black ribbons and one curved ahoge, violet purple eyes, black pointed witch hat with gold band, black witch cape over black-and-white frilly dress with red chest ribbon, black thigh-high stockings"
+  },
+  {
+    "id": "mako",
+    "serial": 45,
+    "name": "常陆茉子",
+    "enName": "Hitachi Mako",
+    "work": "千恋*万花",
+    "year": 2016,
+    "faction": "yuzusoft",
+    "rarity": "N",
+    "score": 84,
+    "scene": "traditional_shrine",
+    "traits": [
+      {
+        "label": "忍者",
+        "tier": 3
+      },
+      {
+        "label": "家务",
+        "tier": 3
+      },
+      {
+        "label": "忠诚",
+        "tier": 3
+      }
+    ],
+    "quote": "别把我当小孩子啊，我可是货真价实的忍者！",
+    "bio": "有地家的忍者保镖，黑色长发与呆毛，戴着额带与围巾时总会露出可靠又腼腆的表情。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long straight jet-black hair with one prominent ahoge and spiky bangs, emerald-green eyes, long black ninja scarf wrapped around neck over dark navy sleeveless ninja haori top with pink chest ribbons and white-and-purple waist sash, dark navy skirt, black arm warmers, holding a silver kunai"
+  },
+  {
+    "id": "nanami",
+    "serial": 46,
+    "name": "在原七海",
+    "enName": "Arihara Nanami",
+    "work": "RIDDLE JOKER",
+    "year": 2018,
+    "faction": "yuzusoft",
+    "rarity": "N",
+    "score": 83,
+    "scene": "cozy_room",
+    "traits": [
+      {
+        "label": "兄控",
+        "tier": 3
+      },
+      {
+        "label": "害羞",
+        "tier": 3
+      },
+      {
+        "label": "努力",
+        "tier": 3
+      }
+    ],
+    "quote": "哥哥，今天也辛苦啦，家务就全都交给七海吧！",
+    "bio": "有原晓的义妹，长着金色双马尾的害羞少女，守护着哥哥的日常。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long golden blonde hair in twin tails with V-shaped bangs and red bow ribbons, crimson red eyes, pale cream-yellow vest top over white shirt with red bow tie, dark navy pleated miniskirt, black thigh-high stockings"
+  },
+  {
+    "id": "meguru",
+    "serial": 47,
+    "name": "因幡爱瑠",
+    "enName": "Inaba Meguru",
+    "work": "魔女的夜宴",
+    "year": 2015,
+    "faction": "yuzusoft",
+    "rarity": "N",
+    "score": 82,
+    "scene": "dusk_classroom",
+    "traits": [
+      {
+        "label": "元气",
+        "tier": 3
+      },
+      {
+        "label": "游戏宅",
+        "tier": 3
+      },
+      {
+        "label": "话痨",
+        "tier": 3
+      }
+    ],
+    "quote": "Ciallo～(∠·ω< )⌒★",
+    "bio": "姬松学园的一年级学妹，用“Ciallo”打招呼的橙发少女，其实是独自玩游戏的宅女。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, long wavy apricot-orange hair in side ponytail tied with a blue scrunchie, bright red-pink eyes, pink-and-white letterman jacket and yellow scarf over white sailor blouse with grey collar, grey pleated skirt, black knee socks"
+  },
+  {
+    "id": "yoshino",
+    "serial": 48,
+    "name": "朝武芳乃",
+    "enName": "Tomotake Yoshino",
+    "work": "千恋*万花",
+    "year": 2016,
+    "faction": "yuzusoft",
+    "rarity": "N",
+    "score": 80,
+    "scene": "traditional_shrine",
+    "traits": [
+      {
+        "label": "巫女",
+        "tier": 3
+      },
+      {
+        "label": "笨拙",
+        "tier": 3
+      },
+      {
+        "label": "认真",
+        "tier": 3
+      }
+    ],
+    "quote": "既然折断了神刀丛雨丸，你就要负责成为我的未婚夫！",
+    "bio": "宝织神社的巫女姬，白发双马尾搭配朱红袴裙，总是努力装作冷静。",
+    "prompt": "chibi big-head anime character sprite, front facing standing pose, cute 2-head proportion, crisp pixel art, very long silver-white hair in twin tails with red tassel ribbons and pink-and-white flower ornaments, clear blue eyes, white miko kimono top with red neck bow, crimson-red hakama skirt, white socks"
+  }
+]

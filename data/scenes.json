@@ -1,0 +1,79 @@
+[
+  {
+    "id": "sakura_slope",
+    "name": "樱花校园坡道",
+    "particle": "sakura",
+    "palette": ["#ffb7c5", "#8fd0ff", "#7a5c4a"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, spring school hill slope lined with blooming pink cherry blossom trees, pale blue morning sky with soft clouds, light grey asphalt path climbing diagonally, fallen petals on the ground, school building silhouette far away, clean empty flat lower-center foreground space for a character, no people, no text, limited soft pastel palette"
+  },
+  {
+    "id": "dusk_classroom",
+    "name": "黄昏教室窗边",
+    "particle": "dust",
+    "palette": ["#ffb35c", "#6b4a3a", "#3b2f5a"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, empty Japanese classroom at sunset, large window with orange and purple dusk sky, golden light beams across wooden floor, rows of wooden desks and chairs in the back, chalkboard on the side, clean open floor in lower-center foreground for a character, no people, no text, warm amber and violet palette"
+  },
+  {
+    "id": "traditional_shrine",
+    "name": "和风古神社鸟居",
+    "particle": "autumn",
+    "palette": ["#d83a2e", "#e8a24a", "#3f5a3a"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, Japanese shrine courtyard with a vermilion red torii gate, stone lanterns, stone path and steps, tall green and red maple trees, hanging paper lanterns, soft afternoon light, clean empty stone path in lower-center foreground for a character, no people, no text, vermilion green and warm gold palette"
+  },
+  {
+    "id": "akiba_street",
+    "name": "秋叶原霓虹街头",
+    "particle": "neon",
+    "palette": ["#ff4fa3", "#35d6ff", "#1c1b3a"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, Akihabara street at night, glowing neon signs in pink cyan and yellow, tall electronics shop buildings, vending machines, wet reflective pavement, dark navy sky, clean empty sidewalk in lower-center foreground for a character, no people, no readable text, cyberpunk-lite magenta cyan and indigo palette"
+  },
+  {
+    "id": "summer_beach",
+    "name": "夏日海滨堤岸",
+    "particle": "sparkle",
+    "palette": ["#4fc3f7", "#fff2c6", "#2e7d9a"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, summer seaside embankment with a concrete sea wall and guard rail, bright blue ocean horizon, big white cumulonimbus clouds, sunlit sand and small waves, distant lighthouse, clean empty promenade in lower-center foreground for a character, no people, no text, bright cyan sky blue and warm sand palette"
+  },
+  {
+    "id": "snow_street",
+    "name": "冬夜飘雪街灯",
+    "particle": "snow",
+    "palette": ["#cfe6ff", "#4a5b8c", "#ffd88a"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, quiet winter night street with falling snow, warm glowing vintage street lamps, snow-covered ground and bare trees, small houses with lit windows far away, deep blue night sky, clean empty snowy path in lower-center foreground for a character, no people, no text, icy blue and warm lamp yellow palette"
+  },
+  {
+    "id": "fantasy_shrine",
+    "name": "奇幻圣殿石阶",
+    "particle": "holy",
+    "palette": ["#e9d27a", "#5a6fb5", "#d9e4ff"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, fantasy holy temple with wide white stone steps, tall marble pillars, glowing golden light rays from above, floating light motes, deep blue-purple sky with stars, ancient sword pedestal in the distance, clean empty stone landing in lower-center foreground for a character, no people, no text, gold white and royal blue palette"
+  },
+  {
+    "id": "cozy_room",
+    "name": "温馨日常卧室",
+    "particle": "warm",
+    "palette": ["#f6c28b", "#c9856b", "#7a5a7a"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, cozy anime bedroom interior with a wooden floor, soft rug, bed with pastel blanket, bookshelf with colorful books, desk with a lamp and window with curtains, warm afternoon light, clean open rug area in lower-center foreground for a character, no people, no text, warm peach pink and soft brown palette"
+  },
+  {
+    "id": "mystic_forest",
+    "name": "月夜奇幻森林",
+    "particle": "firefly",
+    "palette": ["#2e5b4a", "#8fe6a0", "#1b2447"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, mystical moonlit forest at night with a big full moon, tall dark teal trees, glowing mushrooms and tiny fireflies, mist along the ground, mossy dirt path, deep blue sky, clean empty mossy clearing in lower-center foreground for a character, no people, no text, dark teal emerald green and moonlight blue palette"
+  },
+  {
+    "id": "neon_stage",
+    "name": "闪耀演出舞台",
+    "particle": "notes",
+    "palette": ["#b46bff", "#35e0ff", "#ff5fb0"],
+    "prompt": "16-bit anime visual novel pixel art background diorama, 96x64, idol concert stage with glittering spotlights and light beams in purple cyan and pink, big LED backdrop with star shapes, glossy stage floor with reflections, speaker stacks on the sides, glowing glow-stick crowd silhouettes far below, clean empty stage floor in lower-center foreground for a character, no people on stage, no text, vivid violet cyan and magenta palette"
+  },
+  {
+    "id": "kazatsugahama_feathers",
+    "name": "风津之滨·海岸公路",
+    "particle": "feathers",
+    "palette": ["#2e8ef7", "#ffffff", "#9c524b"],
+    "prompt": "16-bit Japanese anime visual novel pixel art background diorama, 96x64, iconic Japanese summer coastal road in Kazatsugahama from Irotoridori no Sekai, vivid deep cobalt-cerulean summer blue sky with towering bright white sunlit cumulonimbus clouds, steep lush sunlit green forested mountain slope on the upper-right topped by a single slender white modern wind turbine, traditional Japanese seaside town houses with dark grey tiled roofs at the hill base, sparkling blue ocean with coastal rocks and distant curving sandy beach bay on the left, dark shadowed concrete seawall along the road, clean empty curving cool grey asphalt coastal road with reddish-brown and white striped shoulder lane in the lower-center foreground, no people, no cars, no text"
+  }
+]

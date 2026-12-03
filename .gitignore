@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.pem
+
+# Build output & deployment packages
+dist/
+*.zip
+
+# Python & Node caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+
+# Local tooling
+.vercel/
+.idea/
+.vscode/
+*.log

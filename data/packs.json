@@ -1,0 +1,225 @@
+{
+  "rarities": [
+    { "key": "N",   "label": "普通", "rank": 0, "short": "N",   "color": "#9aa3ad", "gradient": ["#c7cdd4", "#7d8791"] },
+    { "key": "R",   "label": "稀有", "rank": 1, "short": "R",   "color": "#3a7bd5", "gradient": ["#6fb1ff", "#2a56b8"] },
+    { "key": "SR",  "label": "超稀有", "rank": 2, "short": "SR",  "color": "#a24bd9", "gradient": ["#d49bff", "#6a2fb0"] },
+    { "key": "SSR", "label": "传说", "rank": 3, "short": "SSR", "color": "#f2b632", "gradient": ["#ffe27a", "#d98a12"] },
+    { "key": "UR",  "label": "殿堂", "rank": 4, "short": "UR",  "color": "#ff5fa8", "gradient": ["#ff7ad1", "#59d8ff"] }
+  ],
+  "packs": [
+    {
+      "id": "base",
+      "name": "全图鉴基础包",
+      "subtitle": "全部 786 位角色 · 星空蓝紫箔",
+      "faction": null,
+      "weights": [1000, 500, 100, 10, 1],
+      "cardsMin": 1,
+      "cardsMax": 1,
+      "price": 50,
+      "sky": ["#1a1a4e", "#4b2f8f", "#7b5bd6"],
+      "accent": "#b9a2ff",
+      "emblem": "★"
+    },
+    {
+      "id": "key",
+      "name": "Key 社催泪包",
+      "subtitle": "Key 社名作 · 樱粉晚霞箔",
+      "faction": "key",
+      "weights": [1000, 500, 100, 10, 1],
+      "cardsMin": 3,
+      "cardsMax": 5,
+      "price": 80,
+      "sky": ["#ff9cb8", "#ffb78a", "#7a5aa8"],
+      "accent": "#ffd1e0",
+      "emblem": "✿"
+    },
+    {
+      "id": "typemoon",
+      "name": "型月世界包",
+      "subtitle": "型月宇宙 · 圣剑深蓝金箔",
+      "faction": "typemoon",
+      "weights": [1000, 500, 100, 10, 1],
+      "cardsMin": 3,
+      "cardsMax": 4,
+      "price": 80,
+      "sky": ["#0b1a4a", "#1f3b8c", "#d4a73a"],
+      "accent": "#ffd86b",
+      "emblem": "⚔"
+    },
+    {
+      "id": "yuzusoft",
+      "name": "柚子社纯爱包",
+      "subtitle": "柚子社纯爱 · 和风朱红箔",
+      "faction": "yuzusoft",
+      "weights": [1000, 500, 100, 10, 1],
+      "cardsMin": 3,
+      "cardsMax": 4,
+      "price": 80,
+      "sky": ["#8a1f2a", "#d83a2e", "#f2a65a"],
+      "accent": "#ffc9a0",
+      "emblem": "⛩"
+    },
+    {
+      "id": "classic_gal",
+      "name": "神作悬疑包",
+      "subtitle": "神作悬疑 GalGame · 霓虹琥珀箔",
+      "faction": "classic_gal",
+      "weights": [1000, 500, 100, 10, 1],
+      "cardsMin": 3,
+      "cardsMax": 5,
+      "price": 80,
+      "sky": ["#2a1740", "#c8651b", "#ffb52e"],
+      "accent": "#ffd27a",
+      "emblem": "◈"
+    },
+    {
+      "id": "anime",
+      "name": "人气动漫包",
+      "subtitle": "人气动漫 · 苍蓝星云箔",
+      "faction": "anime",
+      "weights": [1000, 500, 100, 10, 1],
+      "cardsMin": 3,
+      "cardsMax": 5,
+      "price": 80,
+      "sky": ["#08254a", "#1d6fb8", "#7fd6ff"],
+      "accent": "#a8e6ff",
+      "emblem": "✦"
+    },
+    {
+      "id": "rare",
+      "name": "稀有精选包",
+      "subtitle": "全部角色（R 以上）· 紫晶全息箔",
+      "faction": null,
+      "weights": [0, 500, 120, 15, 2],
+      "cardsMin": 3,
+      "cardsMax": 4,
+      "price": 220,
+      "sky": ["#2b0f4a", "#7a2fc0", "#e07bff"],
+      "accent": "#f0b8ff",
+      "emblem": "◆"
+    },
+    {
+      "id": "gold",
+      "name": "黄金殿堂包",
+      "subtitle": "全部角色（SSR 以上）· 耀金箔",
+      "faction": null,
+      "weights": [0, 0, 0, 10, 2],
+      "cardsMin": 1,
+      "cardsMax": 1,
+      "price": 600,
+      "sky": ["#5a3a05", "#c98a12", "#ffe27a"],
+      "accent": "#fff0a8",
+      "emblem": "♛"
+    }
+  ],
+  "trophies": [
+    {
+      "id": "first_pack",
+      "name": "初次拆包",
+      "desc": "开启你的第一包卡包",
+      "icon": "📦",
+      "condition": { "type": "packs_opened", "value": 1 },
+      "rewardExp": 5,
+      "rewardPackId": "base"
+    },
+    {
+      "id": "collect_10",
+      "name": "初窥门径",
+      "desc": "图鉴收集 10 位不同角色",
+      "icon": "🔟",
+      "condition": { "type": "unique_cards", "value": 10 },
+      "rewardExp": 10,
+      "rewardPackId": "base"
+    },
+    {
+      "id": "collect_25",
+      "name": "卡册过半",
+      "desc": "图鉴收集 25 位不同角色",
+      "icon": "📚",
+      "condition": { "type": "unique_cards", "value": 25 },
+      "rewardExp": 20,
+      "rewardPackId": "rare"
+    },
+    {
+      "id": "collect_48",
+      "name": "图鉴达人",
+      "desc": "图鉴收集 48 位不同角色",
+      "icon": "🏆",
+      "condition": { "type": "unique_cards", "value": 48 },
+      "rewardExp": 50,
+      "rewardPackId": "gold"
+    },
+    {
+      "id": "first_sr",
+      "name": "紫光乍现",
+      "desc": "首次抽到 SR 角色",
+      "icon": "💜",
+      "condition": { "type": "first_rarity", "target": "SR" },
+      "rewardExp": 8,
+      "rewardPackId": "base"
+    },
+    {
+      "id": "first_ssr",
+      "name": "鎏金降临",
+      "desc": "首次抽到 SSR 角色",
+      "icon": "🌟",
+      "condition": { "type": "first_rarity", "target": "SSR" },
+      "rewardExp": 15,
+      "rewardPackId": "rare"
+    },
+    {
+      "id": "first_ur",
+      "name": "殿堂顶流",
+      "desc": "首次抽到 UR 角色",
+      "icon": "🌈",
+      "condition": { "type": "first_rarity", "target": "UR" },
+      "rewardExp": 30,
+      "rewardPackId": "gold"
+    },
+    {
+      "id": "faction_key",
+      "name": "Key 社全收集",
+      "desc": "集齐 Key 社阵营全部角色",
+      "icon": "🌸",
+      "condition": { "type": "faction_complete", "target": "key" },
+      "rewardExp": 25,
+      "rewardPackId": "key"
+    },
+    {
+      "id": "faction_typemoon",
+      "name": "型月全收集",
+      "desc": "集齐型月阵营全部角色",
+      "icon": "⚔️",
+      "condition": { "type": "faction_complete", "target": "typemoon" },
+      "rewardExp": 25,
+      "rewardPackId": "typemoon"
+    },
+    {
+      "id": "faction_yuzusoft",
+      "name": "柚子社全收集",
+      "desc": "集齐柚子社阵营全部角色",
+      "icon": "⛩️",
+      "condition": { "type": "faction_complete", "target": "yuzusoft" },
+      "rewardExp": 25,
+      "rewardPackId": "yuzusoft"
+    },
+    {
+      "id": "faction_classic_gal",
+      "name": "神作悬疑全收集",
+      "desc": "集齐神作悬疑阵营全部角色",
+      "icon": "🔍",
+      "condition": { "type": "faction_complete", "target": "classic_gal" },
+      "rewardExp": 25,
+      "rewardPackId": "classic_gal"
+    },
+    {
+      "id": "faction_anime",
+      "name": "人气动漫全收集",
+      "desc": "集齐人气动漫阵营全部角色",
+      "icon": "🎬",
+      "condition": { "type": "faction_complete", "target": "anime" },
+      "rewardExp": 25,
+      "rewardPackId": "anime"
+    }
+  ]
+}
