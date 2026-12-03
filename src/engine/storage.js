@@ -110,8 +110,20 @@ export function decodeShareCode(code) {
 }
 
 export const CHEAT_UNLOCK_ALL_CODE = 'ehzufn';
+export const CHEAT_STARDUST_CODE = 'show me the money';
+export const CHEAT_STARDUST_AMOUNT = 100_000;
+
+function normalizeCheatInput(code) {
+  if (typeof code !== 'string') return '';
+  return code.trim().toLowerCase().replace(/\s+/g, ' ');
+}
 
 /** Returns true if the share-code input matches the unlock-all cheat code. */
 export function isUnlockAllCheatCode(code) {
-  return typeof code === 'string' && code.trim().toLowerCase() === CHEAT_UNLOCK_ALL_CODE;
+  return normalizeCheatInput(code) === CHEAT_UNLOCK_ALL_CODE;
+}
+
+/** Returns true if the share-code input matches the stardust cheat code. */
+export function isStardustCheatCode(code) {
+  return normalizeCheatInput(code) === CHEAT_STARDUST_CODE;
 }

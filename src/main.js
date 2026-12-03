@@ -1,6 +1,14 @@
 // App bootstrapper: loads data, owns game state, HUD, tab routing, toasts,
 // level-up chest modal and shared-card deep links.
-import { loadState, saveState, decodeShareCode, isUnlockAllCheatCode, STORAGE_KEY } from './engine/storage.js';
+import {
+  loadState,
+  saveState,
+  decodeShareCode,
+  isUnlockAllCheatCode,
+  isStardustCheatCode,
+  CHEAT_STARDUST_AMOUNT,
+  STORAGE_KEY,
+} from './engine/storage.js';
 import { openLevelChest, EXP_CELLS } from './engine/progression.js';
 import { soundEngine } from './render/sound.js';
 import { drawPackArtwork } from './render/pack3d.js';
@@ -204,6 +212,21 @@ async function boot() {
         soundEngine.playTrophy?.();
         unlockAllCollection();
         switchTab('binder');
+        return true;
+      }
+      if (isStardustCheatCode(code)) {
+        soundEngine.unlock?.();
+        soundEngine.playCoin?.();
+        const next = {
+          ...state,
+          stardust: state.stardust + CHEAT_STARDUST_AMOUNT,
+          stats: {
+            ...state.stats,
+            stardustEarned: (state.stats?.stardustEarned ?? 0) + CHEAT_STARDUST_AMOUNT,
+          },
+        };
+        ctx.setState(next);
+        showToast(`💰 作弊码生效：星尘 +${CHEAT_STARDUST_AMOUNT.toLocaleString('zh-CN')}`, { kind: 'success' });
         return true;
       }
       const decoded = decodeShareCode(code);

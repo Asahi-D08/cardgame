@@ -30,7 +30,10 @@ import {
   encodeShareCode,
   decodeShareCode,
   isUnlockAllCheatCode,
+  isStardustCheatCode,
   CHEAT_UNLOCK_ALL_CODE,
+  CHEAT_STARDUST_CODE,
+  CHEAT_STARDUST_AMOUNT,
 } from '../src/engine/storage.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -491,6 +494,22 @@ test('unlock-all cheat code ehzufn matches case-insensitively with trim and does
   assert.equal(isUnlockAllCheatCode(null), false);
   assert.equal(isUnlockAllCheatCode(encodeShareCode('saber', 1, 1700000000000)), false);
   assert.equal(decodeShareCode('ehzufn'), null);
+});
+
+test('stardust cheat code "show me the money" matches flexibly and grants 100000', () => {
+  assert.equal(CHEAT_STARDUST_CODE, 'show me the money');
+  assert.equal(CHEAT_STARDUST_AMOUNT, 100000);
+  assert.equal(isStardustCheatCode('show me the money'), true);
+  assert.equal(isStardustCheatCode('  SHOW ME THE MONEY \n'), true);
+  assert.equal(isStardustCheatCode('Show  Me   The  Money'), true);
+  assert.equal(isStardustCheatCode('showmethemoney'), false);
+  assert.equal(isStardustCheatCode('show me the money!'), false);
+  assert.equal(isStardustCheatCode(''), false);
+  assert.equal(isStardustCheatCode(null), false);
+  assert.equal(isStardustCheatCode(encodeShareCode('saber', 1, 1700000000000)), false);
+  assert.equal(decodeShareCode('show me the money'), null);
+  assert.equal(isUnlockAllCheatCode('show me the money'), false);
+  assert.equal(isStardustCheatCode('ehzufn'), false);
 });
 
 test('pack card counts: base & gold yield 1 card, other packs yield 3-5 cards within configured range', () => {
